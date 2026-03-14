@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>gabOS Application</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/react/17.0.2/umd/react.production.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/17.0.2/umd/react-dom.production.min.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            margin: 0;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div id="root"></div>
+
+    <script>
+        // Example React component
+        const App = () => {
+            return (
+                <div>
+                    <h1>Welcome to gabOS</h1>
+                    <p>This is a standalone application using React.</p>
+                </div>
+            );
+        };
+
+        // Mounting the React component
+        ReactDOM.render(<App />, document.getElementById('root'));
+    </script>
+</body>
+</html>
